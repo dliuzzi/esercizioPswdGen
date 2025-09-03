@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    flex-direction: column;
+    font-family: 'Roboto';
+}
+
+main {
+    flex-grow: 1;
+    background-color: #33006e;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+main * {
+    color: white;
+}
+
+#boxPassword {
+    background-color: #5003a8;
+    min-width: 20rem;
+    border-radius: 1rem;
+    border-style: solid;
+    border-color: #6402d4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#boxPassword * {
+    text-align: center;
+}
+
+.boxItem {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.boxItem p {
+    margin: 0;
+}
+
+#genPswdBtn {
+    background-color: #6402d4;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+}
+
+#title {
+    text-align: center;
+}
+
+header {
+    display: flex;
+    background-color: blueviolet;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+footer {
+    background-color: #5003a8;
+    color: white;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+#leftNav {
+    flex-grow: 1;
+}
+
+footer {
+    text-align: center;
+}
